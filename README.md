@@ -8,3 +8,4 @@
 - Runtime evidence: `publish/extra100-traggo-runtime-x86-20261204.json`, `publish/extra100-traggo-runtime-arm64-20261204.json`
 
 This package is prepared offline and has not been submitted to TerraMaster.
+- Package version: `1.0.0`
